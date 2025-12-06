@@ -69,7 +69,7 @@ cat > /etc/httpd/conf.d/http-redirect.conf <<'EOF'
 </VirtualHost>
 EOF
 
-sed -i 's/#LoadModule rewrite_module/LoadModule rewrite_module/' /etc/httpd/conf.modules.d/00-base.conf || true
+sed -i 's/#LoadModule rewrite_module/LoadModule rewrite_module/' /etc/httpd/conf.modules.d/00-base.conf
 
 
 systemctl restart httpd
